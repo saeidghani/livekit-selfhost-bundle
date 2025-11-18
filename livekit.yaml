@@ -1,0 +1,12 @@
+api_key: devkey
+api_secret: devsecret
+
+rtc:
+  port_range_start: 40000
+  port_range_end: 50000
+
+turn:
+  enabled: true
+  domain: example.com
+  tls_port: 5349
+  udp_port: 3478
